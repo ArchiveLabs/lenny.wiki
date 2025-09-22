@@ -4,7 +4,7 @@ I wanted to provide an update/overview about the current status of the Lenny Lib
 
 If you have `docker` and `git` then installation is pretty easy:
 
-```git clone git@github.com:ArchiveLabs/lenny.git && cd lenny && ./run.sh```
+```git clone git@github.com:ArchiveLabs/lenny.git && cd lenny && make all```
 
 * When Lenny is `composed`, it creates 5 containers:
     * `api` The main application container that runs `nginx` and a FastAPI app for doing all the Lenny stuff with Lenny *items*
