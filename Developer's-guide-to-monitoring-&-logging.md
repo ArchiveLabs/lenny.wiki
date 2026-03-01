@@ -3,7 +3,12 @@
 Lenny's services run inside Docker containers. You can monitor the application logs using standard Docker commands. 
 
 #### Application Logs
-To view the output of the FastAPI application (or any other container), use the `docker logs` command:
+To view the output of the FastAPI application (or any other container), use the `docker logs` command's custom `make` commands:
+
+```bash
+# Follow all docker internal contianer log's in one place.
+make log
+```
 
 ```bash
 # Follow logs for the API and Nginx container
