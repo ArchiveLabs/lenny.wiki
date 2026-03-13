@@ -12,3 +12,4 @@ These rules apply to:
 1. Assignee to PR should not be author
 2. If a PR is not ready for review, please mark as draft
 3. Merger should be PR Assignee (i.e. the reviewer) or author upon receiving reviewer sign-off
+4. Lint and tests must pass prior to merge
